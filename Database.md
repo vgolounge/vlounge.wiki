@@ -55,7 +55,7 @@ Index of all items from opskins VGO api. Api url used for the list is https://ap
 ---
 
 ## leagues
-A list of esport leagues. parsed from hltv.org
+A list of esport leagues.
 
 |Column Name | Type | Description|
 |------------|------|------------|
@@ -141,7 +141,7 @@ the matches that are played in this particular tournament. Matches are a collect
 | series_id | int | FK for series ->id | 
 | match_type | string | BO1 BO3 BO5 BO7 Best of X | 
 | videogame_id | int | FK for videogames_index |
-| stub | string | the stub of the match will be hltv match_id |
+| stub | string | the stub of the match can be external id |
 
 &nbsp;  
 
@@ -151,7 +151,7 @@ the matches that are played in this particular tournament. Matches are a collect
 |Column Name | Type | Description|
 |------------|------|------------|
 | match_id | int PK | FK to matches- id table|
-| source | string PK | this is the class that hltv assigns to each bet odd provider eg: `geoprovider_egb`, `geoprovider_betway` |
+| source | string PK | source where the odds were taken from |
 | team_1_id | int | FK to teams-> id  table for team 1 |
 | team_2_id | int | FK to teams -> id table for team 2 |
 | team1_odd | double | the odd the team 1 will win |
@@ -224,7 +224,7 @@ the players table will be the index of the players that are associated with team
 | name | string | the screen name |
 | first_name | string | the first name of the player |
 | last_name | string | the last name of the player |
-| slug | string | this will be the hltv.org id |
+| slug | string | external id for the player |
 | bio | text | the bio of the player can be empty right now | 
 | role | string | the role of the player in the team only for some games |
 | hometown | string | the home town of the person |
